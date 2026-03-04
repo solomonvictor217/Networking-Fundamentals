@@ -1,0 +1,59 @@
+The OSI (Open Systems Interconnection) Model is a conceptual framework used to understand how different networking systems communicate with each other. It divides the communication process into seven layers, each with a specific role.
+The 7 Layers of the OSI Model;
+7. Application Layer: This layer interacts directly with the end user. It provides network services such as email, web browsing, and file transfers. Example: You decide to send a message to your friend. This is like opening WhatsApp or writing an email. You are starting the communication process.
+
+6. Presentation Layer: This layer translates, encrypts, and compresses data. It ensures the data is in a readable format for the application layer. Example: You choose the language of the message (English, Yoruba, French). If needed, you translate it or encode it (for example, using secret code or emojis). This ensures the receiver understands the message.
+
+5. Session Layer: This layer establishes, manages, and terminates communication sessions between devices. Example: You call your friend and say, "Hello, can we talk?" The conversation begins. When the discussion ends, you say goodbye and hang up. That entire conversation period is the session.
+
+4. Transport Layer: This layer ensures reliable data transfer. It handles error checking, flow control, and ensures data arrives completely and in order. Example: Imagine sending a long letter in multiple pages. Your number each page (1 of 5, 2 of 5, etc.). If a page is missing, the receiver asks you to resend it. This ensures complete delivery.
+
+3. Network Layer: This layer determines the best path for data to travel across networks. It uses IP addresses for routing. Example: You write your friend’s home address on an envelope. The postal service decides the best roads and routes to deliver the letter to the correct city and house.
+
+2. Data Link Layer: This layer handles communication between devices on the same network. It manages MAC addresses and detects errors in physical transmission. Example: Inside your friend’s apartment building, the security guard checks the apartment number and ensures the letter is delivered to the correct door.
+
+1. Physical Layer: This layer transmits raw bits (0s and 1s) over physical media like cables, fiber optics, or radio waves. Example: The actual physical movement of the letter — trucks, airplanes, motorcycles — carrying it from one location to another. It is the physical delivery process.
+
+
+122.140.201.66/16
+IP Address: 122.140.201.66
+CIDR Notation: /16
+
+/16 is CIDR notation, which means the first 16 bits are for the network, and the remaining bits (32 − 16 = 16 bits) are for hosts.
+In IPv4, each octet is 8 bits, so 32 bits total:
+[Octet1].[Octet2].[Octet3].[Octet4]
+     8 bits     8 bits      8 bits      8 bits
+For /16, the first two octets (16 bits) are for the network:
+=122.140
+The last two octets (16 bits) are for hosts:
+=201.66
+
+ 	Converting to Subnet Mask
+Network bits (16 ones): 11111111.11111111.00000000.00000000
+Convert each octet from binary to decimal:
+11111111 = 255
+11111111 = 255
+00000000 = 0
+00000000 = 0
+Subnet mask is:    255.255.0.0
+
+
+
+Number "2"
+1. Application Layer 
+This is you typing “www.example.com” into your browser. Your browser uses HTTP/HTTPS (protocols at the application layer).
+
+2. Transport Layer
+Sending an email for instance;
+•	You click Send → the email is split into small chunks (packets).
+•	TCP ensures all chunks reach the recipient and reassembles them in the right order.
+•	If a chunk is lost, TCP requests it again—so no words are missing in your email.
+
+3. Internet Layer
+Loading Web Pages or Cloud Apps
+•	Whenever you click a link in Slack or open Google Docs:
+o	Your request is sent with the server’s IP address.
+o	The Internet layer routes your request across multiple networks, from your office router to your ISP to the cloud server.
+
+4. Link Layer
+This is the physical connection—Wi-Fi, Ethernet, or cellular.
